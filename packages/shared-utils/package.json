@@ -1,0 +1,24 @@
+{
+  "name": "shared-utils",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+   "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "files": [
+    "dist"
+  ],
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "typescript": "~5.8.3"
+  }
+  
+}
